@@ -1,0 +1,4 @@
+__pycache__/
+*.safetensors
+turkce-guard-model/
+*.zip
